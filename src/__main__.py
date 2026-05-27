@@ -85,7 +85,8 @@ def main():
 
     result = run_cli(args)
     if result is None:
-        from src.app import DictionaryTUI  # pylint: disable=import-outside-toplevel
+        from src.app import \
+            DictionaryTUI  # pylint: disable=import-outside-toplevel
 
         app = DictionaryTUI()
         app.run()
