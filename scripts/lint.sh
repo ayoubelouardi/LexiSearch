@@ -18,7 +18,7 @@ echo "==> Installing lint dependencies..."
 pip install $PIP_FLAGS black isort pylint pyright 2>&1 | tail -1
 
 echo "==> Running black..."
-black --target-version py313 src/
+black --target-version py311 src/
 
 echo "==> Running isort..."
 python3 -m isort src/

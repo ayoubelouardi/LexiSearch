@@ -7,7 +7,7 @@ from rapidfuzz import process, fuzz
 
 # Resolve paths
 ROOT_DIR = Path(__file__).resolve().parent.parent
-DB_PATH = ROOT_DIR / "src" / "lexisearch" / "data" / "dictionary.db"
+DB_PATH = ROOT_DIR / "src" / "data" / "dictionary.db"
 PYPROJECT_PATH = ROOT_DIR / "pyproject.toml"
 RESULTS_DIR = ROOT_DIR / "benchmarks" / "results"
 

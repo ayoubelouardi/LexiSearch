@@ -22,7 +22,7 @@ jobs:
         pip install -e .
         pip install black isort pylint pyright
     - name: Run Black
-      run: black --check src/
+      run: black --check --target-version py311 src/
     - name: Run Isort
       run: isort --check src/
     - name: Run Pyright
