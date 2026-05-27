@@ -30,6 +30,10 @@ Documentation = "https://github.com/ayoubelouardi/LexiSearch/tree/main/docs"
 [project.scripts]
 lexisearch = "src.__main__:main"
 
+[tool.isort]
+line_length = 88
+profile = "black"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src"]
 package-data = {"src/data" = ["*.db"]}
