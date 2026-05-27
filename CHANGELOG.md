@@ -5,13 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.3.0] - 2026-05-27
 
 ### Added
-- **Right-Click Copy**: You can now right-click anywhere in the app to instantly copy the currently displayed plain-text definition to your system clipboard.
+- **CLI Mode**: LexiSearch can now be used as a command-line dictionary tool in addition to the TUI.
+- **Argument Parser**: Added `--version`, `--help`, `--definition`/`-d`, `--search`/`-s`, `--limit`/`-n`, `--count`/`-c`, `--random`/`-r`, and `--json`/`-j` flags.
+- **Shared Data Layer**: Extracted `Dictionary` class from the TUI app into a reusable data access layer (`src/dictionary.py`).
+- **JSON Output**: Added `--json` flag for composable machine-readable output with `-d`, `-s`, and `-r`.
+- **Unit Tests**: Added 37 tests covering the Dictionary class, CLI formatter, and argument parser.
 
-### Removed
-- **Command Palette Disabled**: The default `Ctrl+p` command palette has been disabled to streamline the interface and prevent accidental activations.
+### Changed
+- **Repository Structure**: Flattened from `src/lexisearch/` to `src/` for simplicity.
+- **Refactored `app.py`**: Now uses the shared `Dictionary` class instead of raw SQLite queries.
 
 ## [0.2.0-beta] - 2026-05-14
 

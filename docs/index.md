@@ -6,8 +6,8 @@ Welcome to the LexiSearch documentation!
 LexiSearch is an English dictionary TUI (Terminal User Interface).
 
 ## Project Structure
-- `src/lexisearch/app.py`: Contains the main Textual application logic.
-- `src/lexisearch/data/dictionary.db`: The SQLite database containing 176k+ definitions.
+- `src/app.py`: Contains the main Textual application logic.
+- `src/data/dictionary.db`: The SQLite database containing 176k+ definitions.
 - `legacy_data/`: Contains legacy formats (CSV, MySQL) inherited from the upstream project.
 
 ## Contributing

@@ -39,11 +39,11 @@ jobs:
       - name: Build with PyInstaller (Unix)
         if: matrix.os != 'windows-latest'
         run: |
-          pyinstaller --name ${{ matrix.artifact_name }} --onefile --add-data "src/lexisearch/data/dictionary.db:lexisearch/data" src/lexisearch/__main__.py
+          pyinstaller --name ${{ matrix.artifact_name }} --onefile --add-data "src/data/dictionary.db:src/data" src/__main__.py
       - name: Build with PyInstaller (Windows)
         if: matrix.os == 'windows-latest'
         run: |
-          pyinstaller --name ${{ matrix.artifact_name }} --onefile --add-data "src/lexisearch/data/dictionary.db;lexisearch/data" src/lexisearch/__main__.py
+          pyinstaller --name ${{ matrix.artifact_name }} --onefile --add-data "src/data/dictionary.db;src/data" src/__main__.py
       - name: Upload binaries to release
         uses: svenstaro/upload-release-action@v2
         with:

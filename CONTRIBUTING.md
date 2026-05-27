@@ -15,7 +15,7 @@ First off, thank you for considering contributing to LexiSearch! It's people lik
    pip install -e .
    pip install black isort pylint pyright
    ```
-4. Make your changes in `src/lexisearch/`.
+4. Make your changes in `src/`.
 5. Run the linter checks before submitting your Pull Request:
    ```bash
    black src/

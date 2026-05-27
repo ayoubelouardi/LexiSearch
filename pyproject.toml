@@ -4,11 +4,11 @@ build-backend = "hatchling.build"
 
 [project]
 name = "lexisearch"
-version = "0.2.0-beta"
+version = "0.3.0"
 description = "A blazing fast, fuzzy-search enabled English dictionary TUI."
 readme = "README.md"
 authors = [
-    { name = "Open Source Contributor" }
+    { name = "ayoubelouardi" }
 ]
 license = { text = "MIT" }
 requires-python = ">=3.8"
@@ -24,12 +24,12 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/LexiSearch"
-Documentation = "https://github.com/yourusername/LexiSearch/tree/main/docs"
+Homepage = "https://github.com/ayoubelouardi/LexiSearch"
+Documentation = "https://github.com/ayoubelouardi/LexiSearch/tree/main/docs"
 
 [project.scripts]
-lexisearch = "lexisearch.__main__:main"
+lexisearch = "src.__main__:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/lexisearch"]
-package-data = {"src/lexisearch/data" = ["*.db"]}
+packages = ["src"]
+package-data = {"src/data" = ["*.db"]}
