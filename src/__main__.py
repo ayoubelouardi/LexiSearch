@@ -2,7 +2,8 @@
 
 import argparse
 import sys
-from importlib.metadata import version
+
+from src import __version__
 
 
 def _positive_int(value: str) -> int:
@@ -18,10 +19,7 @@ def _positive_int(value: str) -> int:
 
 def get_version() -> str:
     """Return the package version."""
-    try:
-        return version("lexisearch")
-    except (ImportError, TypeError):
-        return "0.2.0-beta"
+    return __version__
 
 
 def create_parser() -> argparse.ArgumentParser:
