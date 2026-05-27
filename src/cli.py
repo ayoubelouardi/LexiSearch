@@ -79,7 +79,7 @@ def _handle_search(d: Dictionary, args: Any) -> int:
     return 0
 
 
-Actions = {
+ACTIONS = {
     "count": _handle_count,
     "random": _handle_random,
     "definition": _handle_definition,
@@ -89,7 +89,7 @@ Actions = {
 
 def run_cli(args: Any) -> Optional[int]:
     """Run CLI mode. Returns exit code or None if no CLI action requested."""
-    for action_name, handler in Actions.items():
+    for action_name, handler in ACTIONS.items():
         if getattr(args, action_name, None):
             d = Dictionary()
             try:
